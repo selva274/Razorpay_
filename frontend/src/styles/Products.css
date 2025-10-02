@@ -1,0 +1,7 @@
+.products-container{
+    display: flex;
+    flex-direction: row;
+}
+.products-container .product-card{
+    padding: 20px;
+}
